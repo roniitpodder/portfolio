@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css"> 
+    <script type="text/javascript" src="scroll.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="nav-links" id="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT ME</a>
+        <a href="#works">WORKS</a>
+        <a href="#educations">EDUCATION</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+</nav>
+
+    </header>
+    <section class="home" id="home">
+    <div class="text">
+        <h1>My<br>Portfolio</h1>
+        <div class="bio">
+            <p>This is <span id="name">Roniit Podder</span>.<br>Welcome to my website.</p>
+        </div>
+        <div class="socials">
+            <a href="https://www.linkedin.com/in/roniit-podder-044b8a302/" target="_main"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/roniitpodder" target="_main"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.facebook.com/roniitpodder" target="_main"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/roniitpodder?igsh=MXQyOWo4OXRyZDI1OQ==" target="_main"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@iced.kid_" target="_main"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+    <div class="image">
+        <img src="image.jpeg" alt="My Photo" id="img1">
+    </div>
+</section>
+<section class="reveal about" id="about">
+    <h2>About me</h2>
+    <p>
+        I’m Roniit Podder — a developer, creator, and storyteller at heart.
+        <br>
+        I love building things that work beautifully — whether it’s writing efficient code, designing smooth user experiences, or exploring ideas through music and video.
+        <br>
+        <br>
+        For me, technology and creativity go hand in hand.
+        <br>
+        Coding challenges sharpen my logic, while music and filmmaking fuel my imagination. Together, they shape the way I think, solve problems, and bring ideas to life.
+        <br>
+        <br>
+        I’m always learning, experimenting, and pushing boundaries — driven by curiosity, passion, and the belief that there’s always a better way to create. 🚀   
+    </p>
+</section>
+<section class="reveal works" id="works">
+    <h2>Works</h2>
+    <div class="work">
+        <p><b>Personal Website</b> : Designed and developed my personal portfolio from scratch, blending minimal aesthetics with functionality to reflect both my technical skills and creative personality.
+        <br>
+        <b>Skills</b> : HTML, CSS, JavaScript</p>
+    </div>
+    <div class="work">
+        <p><b>Open Source Contributions</b> : Actively contributing to open-source projects, collaborating with communities, and building impactful solutions.
+            <br>
+            <b>Skills</b> : HTML, CSS, JavaScript, Git & Github
+    </div>
+    <div class="work">
+        <p><b>DSA & Problem Solving</b> : Gradually building a stronger foundation in Data Structures and Algorithms as part of my ongoing learning journey.
+        <br>
+        <b>Skills</b> : Java, Python</p>
+    </div>
+    <div class="work">
+        <p><b>Visual Storytelling</b> : Exploring the blend of music, narrative, and design through videos and creative visuals, with the hope of telling stories that connect with people.
+            <br>
+            <b>Skills</b> : Cinematography, Scriptwriting, Direction</p>
+    </div>
+    <div class="work">
+        <p><b>Rap & HipHop</b> : Writing and performing rap has been a creative outlet I truly enjoy, and I’ve been fortunate to be recognized in consecutive performances.        
+            <br>
+            <b>Skills</b> : FL Studio</p>
+    </div>    
+</section>
+<section class="reveal educations" id="educations">
+    <h2>Education</h2>
+    <div class="education">
+        <p><b>B.Tech CSE</b> : ITER, Siksha 'O' Anusandhan University, Bhubaneswar<br>
+            <b>Year</b> : 2028</p>
+    </div>
+    <div class="education">
+        <p><b>XII</b> : Aditya Academy Secondary School, Kolkata<br>
+            <b>Year</b> : 2024</p>
+    </div>
+    <div class="education">
+        <p><b>X</b> : WWA Cossipore English School, Kolkata<br>
+            <b>Year</b> : 2022</p>
+    </div>
+</section>
+<footer>
+<section class="reveal contact" id="contact">
+    <h2>Contact me</h2>
+    <p id="mail"><i class="fa-solid fa-envelope"></i> roniitpodder@gmail.com</p>
+    <span id="or">OR</span>
+    <form action="https://formsubmit.co/roniitpodder@gmail.com" method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="New Portfolio Message!">
+
+    <textarea 
+        id="textbox" 
+        name="email" 
+        placeholder="Your E-mail" 
+        rows="1" 
+        required>
+    </textarea>
+    <textarea 
+        id="textbox" 
+        name="message" 
+        placeholder="Your feedback/query here" 
+        rows="5" 
+        required>
+    </textarea>
+    <br>
+    <input type="submit" value="Submit" id="submit">
+</form>
+    <br>
+    <p id="rights">Copyright <i class="fa-regular fa-copyright"></i> RoniitPodder.</p>
+</section>
+</footer>
+</body>
+</html>
